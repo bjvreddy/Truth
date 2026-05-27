@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector" d="M12 24C18.6274 24 24 18.6274 24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 18.6274 5.37258 24 12 24Z" fill="var(--fill-0, #3B5998)"/>
+<path id="Vector_2" d="M15.0168 12.4697H12.8755V20.3143H9.63136V12.4697H8.08842V9.71286H9.63136V7.92884C9.63136 6.65307 10.2374 4.65535 12.9044 4.65535L15.3075 4.66541V7.34144H13.5639C13.2779 7.34144 12.8758 7.48433 12.8758 8.09291V9.71543H15.3002L15.0168 12.4697Z" fill="var(--fill-0, white)"/>
+</g>
+</svg>
